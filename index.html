@@ -1,0 +1,1653 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prathiusha R — Portfolio</title>
+<meta name="description" content="Prathiusha R — Desktop Publishing Operator &amp; B.Sc Physics Graduate. Portfolio, certifications and resume.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8D%83%3C/text%3E%3C/svg%3E">
+
+<style>
+/* ============================= */
+/* 0. TOKENS & RESET             */
+/* ============================= */
+:root{
+  --bg:            #F6FAF3;
+  --bg-panel:      #EEF6E9;
+  --bg-panel-2:    #FFFFFF;
+  --sage:          #7CA57F;
+  --sage-deep:     #4F7C57;
+  --forest:        #26402E;
+  --forest-deep:   #16261B;
+  --ink:           #33403A;
+  --ink-soft:      #62716A;
+  --line:          #DCE8D8;
+  --gold:          #C99A45;
+  --white:         #FFFFFF;
+
+  --font-display: 'Fraunces', 'Iowan Old Style', Georgia, serif;
+  --font-body: 'Manrope', 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif;
+
+  --shadow-sm: 0 2px 10px rgba(38,64,46,0.07);
+  --shadow-md: 0 10px 30px rgba(38,64,46,0.10);
+  --shadow-lg: 0 24px 60px rgba(38,64,46,0.16);
+
+  --radius-sm: 10px;
+  --radius-md: 18px;
+  --radius-lg: 28px;
+
+  --ease: cubic-bezier(.22,.9,.32,1);
+  --nav-h: 76px;
+}
+
+*,*::before,*::after{ box-sizing: border-box; }
+html{ scroll-behavior: smooth; }
+body{
+  margin:0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+img{ max-width:100%; display:block; }
+a{ color:inherit; text-decoration:none; }
+ul{ margin:0; padding:0; list-style:none; }
+button{ font-family:inherit; cursor:pointer; }
+h1,h2,h3,h4{ font-family: var(--font-display); color: var(--forest); margin:0; font-weight:600; }
+p{ margin:0; }
+section{ position:relative; }
+::selection{ background: var(--sage); color:#fff; }
+
+/* Scrollbar */
+::-webkit-scrollbar{ width:10px; }
+::-webkit-scrollbar-track{ background: var(--bg-panel); }
+::-webkit-scrollbar-thumb{ background: var(--sage); border-radius:10px; }
+
+/* Focus visibility */
+a:focus-visible, button:focus-visible, [tabindex]:focus-visible{
+  outline: 2.5px solid var(--sage-deep);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+@media (prefers-reduced-motion: reduce){
+  *{ animation-duration:0.001ms !important; animation-iteration-count:1 !important; transition-duration:0.001ms !important; scroll-behavior:auto !important; }
+}
+
+/* ============================= */
+/* Helpers                       */
+/* ============================= */
+.wrap{
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0 28px;
+}
+.eyebrow{
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+  font-family: var(--font-body);
+  font-weight:700;
+  font-size: 12.5px;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--sage-deep);
+}
+.eyebrow::before{
+  content:"";
+  width: 26px; height: 2px;
+  background: var(--gold);
+  display:inline-block;
+  border-radius:2px;
+}
+.section-head{
+  max-width: 640px;
+  margin: 0 0 46px;
+}
+.section-head h2{
+  font-size: clamp(28px, 4vw, 40px);
+  margin-top: 10px;
+  letter-spacing: -0.01em;
+}
+.section-head p{
+  margin-top: 14px;
+  color: var(--ink-soft);
+  font-size: 16.5px;
+}
+.section-pad{ padding: 108px 0; }
+@media (max-width: 720px){ .section-pad{ padding: 76px 0; } }
+
+.btn{
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+  padding: 14px 26px;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 14.5px;
+  letter-spacing:.01em;
+  border: 1.5px solid transparent;
+  transition: transform .35s var(--ease), box-shadow .35s var(--ease), background .3s ease, color .3s ease, border-color .3s ease;
+  white-space: nowrap;
+}
+.btn svg{ width:17px; height:17px; flex-shrink:0; }
+.btn-primary{
+  background: linear-gradient(135deg, var(--sage-deep), var(--forest));
+  color: #fff;
+  box-shadow: var(--shadow-md);
+}
+.btn-primary:hover{ transform: translateY(-3px); box-shadow: var(--shadow-lg); }
+.btn-ghost{
+  background: transparent;
+  color: var(--forest);
+  border-color: var(--line);
+}
+.btn-ghost:hover{ border-color: var(--sage-deep); background: var(--bg-panel); transform: translateY(-3px); }
+.btn-light{
+  background: #fff;
+  color: var(--forest);
+  box-shadow: var(--shadow-sm);
+}
+.btn-light:hover{ transform: translateY(-3px); box-shadow: var(--shadow-md); }
+
+/* Reveal-on-scroll */
+.reveal{
+  opacity: 0;
+  transform: translateY(34px);
+  transition: opacity .9s var(--ease), transform .9s var(--ease);
+}
+.reveal.in{ opacity:1; transform:none; }
+.reveal-stagger > *{ transition-delay: calc(var(--i, 0) * 90ms); }
+
+/* ============================= */
+/* 1. Ambient floating leaves     */
+/* ============================= */
+.leaf-field{
+  position: fixed;
+  inset:0;
+  pointer-events:none;
+  z-index:0;
+  overflow:hidden;
+}
+.leaf{
+  position:absolute;
+  opacity:.14;
+  color: var(--sage-deep);
+  animation: drift linear infinite;
+}
+@keyframes drift{
+  0%{ transform: translate3d(0,0,0) rotate(0deg); }
+  50%{ transform: translate3d(14px,-24px,0) rotate(16deg); }
+  100%{ transform: translate3d(0,0,0) rotate(0deg); }
+}
+
+/* ============================= */
+/* 2. NAV                        */
+/* ============================= */
+.nav{
+  position: fixed;
+  top:0; left:0; right:0;
+  z-index: 500;
+  height: var(--nav-h);
+  display:flex;
+  align-items:center;
+  transition: background .4s ease, box-shadow .4s ease, backdrop-filter .4s ease;
+}
+.nav.scrolled{
+  background: rgba(246,250,243,0.86);
+  backdrop-filter: blur(14px) saturate(140%);
+  box-shadow: 0 2px 24px rgba(38,64,46,.08);
+}
+.nav-inner{
+  width:100%;
+  max-width:1180px;
+  margin:0 auto;
+  padding: 0 28px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+}
+.brand{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  font-family: var(--font-display);
+  font-weight:600;
+  font-size: 21px;
+  color: var(--forest);
+}
+.brand-mark{
+  width: 38px; height:38px;
+  border-radius: 40% 60% 55% 45% / 55% 45% 55% 45%;
+  background: linear-gradient(145deg, var(--sage), var(--sage-deep));
+  display:flex; align-items:center; justify-content:center;
+  color:#fff; font-family: var(--font-display); font-weight:700; font-size:16px;
+  flex-shrink:0;
+  box-shadow: var(--shadow-sm);
+}
+.nav-links{
+  display:flex;
+  align-items:center;
+  gap: 4px;
+}
+.nav-links a{
+  padding: 9px 15px;
+  font-size: 14px;
+  font-weight:600;
+  color: var(--ink-soft);
+  border-radius: 999px;
+  transition: color .25s ease, background .25s ease;
+  position:relative;
+}
+.nav-links a:hover{ color: var(--forest); background: rgba(124,165,127,0.14); }
+.nav-links a.active{ color: var(--forest); background: rgba(124,165,127,0.22); }
+.nav-cta{ display:flex; align-items:center; gap:12px; }
+.hamburger{
+  display:none;
+  width: 44px; height:44px;
+  border-radius: 50%;
+  background: var(--bg-panel);
+  border:none;
+  align-items:center; justify-content:center;
+  flex-direction:column;
+  gap:5px;
+}
+.hamburger span{
+  width:19px; height:2px; background: var(--forest); border-radius:2px;
+  transition: transform .35s var(--ease), opacity .3s ease;
+}
+.hamburger.open span:nth-child(1){ transform: translateY(7px) rotate(45deg); }
+.hamburger.open span:nth-child(2){ opacity:0; }
+.hamburger.open span:nth-child(3){ transform: translateY(-7px) rotate(-45deg); }
+
+.mobile-menu{
+  position: fixed;
+  top: var(--nav-h); left:0; right:0; bottom:0;
+  background: var(--bg);
+  z-index: 480;
+  padding: 30px 28px;
+  display:flex; flex-direction:column; gap:6px;
+  transform: translateX(100%);
+  transition: transform .5s var(--ease);
+}
+.mobile-menu.open{ transform: translateX(0); }
+.mobile-menu a{
+  font-family: var(--font-display);
+  font-size: 26px;
+  padding: 14px 4px;
+  border-bottom: 1px solid var(--line);
+  color: var(--forest);
+}
+.mobile-menu .btn{ margin-top: 22px; align-self:flex-start; }
+
+@media (max-width: 900px){
+  .nav-links{ display:none; }
+  .nav-cta .btn-ghost{ display:none; }
+  .hamburger{ display:flex; }
+}
+
+/* ============================= */
+/* 3. HERO                        */
+/* ============================= */
+.hero{
+  min-height: 100vh;
+  display:flex;
+  align-items:center;
+  padding-top: var(--nav-h);
+  position:relative;
+}
+.hero-inner{
+  display:grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 56px;
+  align-items:center;
+  width:100%;
+}
+.hero-eyebrow{ margin-bottom:18px; }
+.hero h1{
+  font-size: clamp(40px, 6.4vw, 74px);
+  line-height: 1.03;
+  letter-spacing: -0.02em;
+  font-weight: 600;
+}
+.hero h1 .line{ display:block; overflow:hidden; }
+.hero h1 .line span{
+  display:inline-block;
+  transform: translateY(110%);
+  animation: lineUp .9s var(--ease) forwards;
+}
+.hero h1 .accent{ color: var(--sage-deep); font-style:italic; font-weight:500; }
+@keyframes lineUp{ to{ transform: translateY(0); } }
+
+.hero-role{
+  margin-top: 22px;
+  font-size: clamp(16px, 2vw, 19px);
+  color: var(--ink-soft);
+  max-width: 540px;
+}
+.hero-actions{
+  margin-top: 36px;
+  display:flex;
+  gap: 16px;
+  flex-wrap:wrap;
+}
+.hero-stats{
+  margin-top: 56px;
+  display:grid;
+  grid-template-columns: repeat(4, auto);
+  gap: 34px;
+}
+.stat-num{
+  font-family: var(--font-display);
+  font-size: clamp(26px, 3vw, 34px);
+  color: var(--forest);
+  font-weight:600;
+  display:flex; align-items:baseline; gap:2px;
+}
+.stat-label{
+  margin-top: 4px;
+  font-size: 12.5px;
+  color: var(--ink-soft);
+  letter-spacing: .03em;
+  max-width: 110px;
+}
+@media (max-width: 620px){
+  .hero-stats{ grid-template-columns: repeat(2,auto); row-gap:26px; }
+}
+
+/* Hero visual */
+.hero-visual{
+  position: relative;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  perspective: 1400px;
+}
+.photo-orbit{ position:relative; width: min(360px, 84vw); aspect-ratio: 3/3.7; }
+.photo-frame{
+  position:absolute; inset:0;
+  border-radius: 46% 54% 58% 42% / 58% 44% 56% 42%;
+  overflow:hidden;
+  box-shadow: var(--shadow-lg);
+  transform-style: preserve-3d;
+  transition: transform .18s ease-out;
+  border: 6px solid #fff;
+  background: var(--bg-panel);
+}
+.photo-frame img{
+  width:100%; height:100%; object-fit:cover;
+  transform: scale(1.02);
+}
+.orbit-ring{
+  position:absolute;
+  inset: -26px;
+  border: 1.5px dashed var(--line);
+  border-radius: 50%;
+  animation: spin 34s linear infinite;
+}
+.orbit-dot{
+  position:absolute;
+  width:12px; height:12px;
+  border-radius:50%;
+  background: var(--gold);
+  top: -6px; left: 50%;
+  box-shadow: 0 0 0 6px rgba(201,154,69,.18);
+}
+@keyframes spin{ to{ transform: rotate(360deg); } }
+
+.badge-float{
+  position:absolute;
+  background:#fff;
+  border-radius: 16px;
+  box-shadow: var(--shadow-md);
+  padding: 12px 16px;
+  display:flex;
+  align-items:center;
+  gap:10px;
+  font-size:13px;
+  font-weight:700;
+  color: var(--forest);
+  animation: floaty 5.5s ease-in-out infinite;
+}
+.badge-float svg{ width:20px; height:20px; color: var(--sage-deep); flex-shrink:0; }
+.badge-1{ top: 6%; left: -8%; animation-delay: .2s; }
+.badge-2{ bottom: 10%; right: -10%; animation-delay: 1.4s; }
+.badge-3{ bottom: -4%; left: 4%; animation-delay: 2.4s; }
+@keyframes floaty{ 0%,100%{ transform: translateY(0);} 50%{ transform: translateY(-14px);} }
+@media (max-width: 980px){
+  .badge-float{ display:none; }
+}
+
+.scroll-cue{
+  position:absolute;
+  left:50%; bottom: 28px;
+  transform: translateX(-50%);
+  display:flex; flex-direction:column; align-items:center; gap:8px;
+  color: var(--ink-soft);
+  font-size:11px; letter-spacing:.12em; text-transform:uppercase; font-weight:700;
+}
+.scroll-cue .stick{
+  width:1.5px; height: 34px;
+  background: linear-gradient(var(--sage-deep), transparent);
+  position:relative; overflow:hidden;
+}
+.scroll-cue .stick::after{
+  content:"";
+  position:absolute; left:0; top:-100%; width:100%; height:100%;
+  background: var(--sage-deep);
+  animation: dropline 2.2s ease-in-out infinite;
+}
+@keyframes dropline{ 0%{ top:-100%; } 60%,100%{ top:100%; } }
+
+@media (max-width: 980px){
+  .hero-inner{ grid-template-columns: 1fr; text-align:center; }
+  .hero-role{ margin-left:auto; margin-right:auto; }
+  .hero-actions{ justify-content:center; }
+  .hero-stats{ justify-content:center; text-align:left; }
+  .hero-visual{ margin-top: 46px; order:-1; }
+}
+
+/* ============================= */
+/* 4. ABOUT                       */
+/* ============================= */
+.about-grid{
+  display:grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items:start;
+}
+.about-text p{ color: var(--ink-soft); font-size: 16.5px; margin-bottom: 16px; }
+.about-text p:last-child{ margin-bottom:0; }
+.about-text .lead{
+  font-family: var(--font-display);
+  font-size: 22px;
+  color: var(--forest);
+  font-style: italic;
+  font-weight:500;
+  line-height:1.5;
+  margin-bottom: 22px;
+}
+.info-grid{
+  display:grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+.info-card{
+  background: var(--bg-panel-2);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  padding: 18px 20px;
+  transition: transform .35s var(--ease), box-shadow .35s var(--ease), border-color .35s ease;
+}
+.info-card:hover{ transform: translateY(-5px); box-shadow: var(--shadow-md); border-color: transparent; }
+.info-card svg{ width:20px; height:20px; color: var(--sage-deep); margin-bottom:10px; }
+.info-card .k{ font-size:11.5px; text-transform:uppercase; letter-spacing:.08em; color: var(--ink-soft); font-weight:700; }
+.info-card .v{ margin-top:4px; font-size:15px; color: var(--forest); font-weight:600; }
+@media (max-width: 900px){
+  .about-grid{ grid-template-columns: 1fr; gap:36px; }
+}
+@media (max-width: 480px){
+  .info-grid{ grid-template-columns: 1fr 1fr; }
+}
+
+/* ============================= */
+/* 5. TIMELINE (Education)        */
+/* ============================= */
+.timeline{
+  position:relative;
+  margin-top: 10px;
+  padding-left: 46px;
+}
+.timeline-vine{
+  position:absolute;
+  left: 13px; top:6px; bottom:6px;
+  width: 2px;
+}
+.timeline-vine svg{ height:100%; width:100%; overflow:visible; }
+.timeline-vine path{
+  fill:none;
+  stroke: var(--line);
+  stroke-width:2;
+}
+.timeline-vine .vine-fill{
+  stroke: var(--sage-deep);
+  stroke-dasharray: 1 1;
+  stroke-dashoffset: 1;
+  transition: stroke-dashoffset .25s linear;
+}
+.t-item{
+  position: relative;
+  padding-bottom: 52px;
+}
+.t-item:last-child{ padding-bottom:0; }
+.t-dot{
+  position:absolute;
+  left: -46px; top:2px;
+  width: 28px; height:28px;
+  border-radius:50%;
+  background:#fff;
+  border: 2px solid var(--sage);
+  display:flex; align-items:center; justify-content:center;
+  transition: background .4s ease, border-color .4s ease, transform .4s ease;
+}
+.t-dot svg{ width:14px; height:14px; color: var(--sage-deep); }
+.t-item.in .t-dot{ background: var(--sage-deep); border-color: var(--sage-deep); transform: scale(1.08); }
+.t-item.in .t-dot svg{ color:#fff; }
+.t-card{
+  background: var(--bg-panel-2);
+  border:1px solid var(--line);
+  border-radius: var(--radius-md);
+  padding: 22px 26px;
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:space-between;
+  gap: 10px 24px;
+  transition: box-shadow .35s var(--ease), transform .35s var(--ease);
+}
+.t-card:hover{ box-shadow: var(--shadow-md); transform: translateY(-3px); }
+.t-card h3{ font-size:19px; }
+.t-card .t-org{ font-size:14px; color: var(--sage-deep); font-weight:700; margin-top:4px; }
+.t-card .t-meta{ font-size:13px; color: var(--ink-soft); margin-top:8px; }
+.t-year{
+  font-family: var(--font-display);
+  font-style:italic;
+  font-size:17px;
+  color: var(--gold);
+  font-weight:600;
+  white-space:nowrap;
+}
+.t-score{
+  display:inline-flex; align-items:center; gap:6px;
+  background: var(--bg-panel);
+  color: var(--forest);
+  font-weight:700; font-size:12.5px;
+  padding: 5px 12px; border-radius:999px;
+  margin-top:10px;
+}
+
+/* ============================= */
+/* 6. SKILLS                      */
+/* ============================= */
+.skills-grid{
+  display:grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+.skill-card{
+  background: var(--bg-panel-2);
+  border:1px solid var(--line);
+  border-radius: var(--radius-md);
+  padding: 28px 26px;
+  transition: transform .4s var(--ease), box-shadow .4s var(--ease);
+}
+.skill-card:hover{ transform: translateY(-8px) rotate(-.4deg); box-shadow: var(--shadow-lg); }
+.skill-icon{
+  width:52px; height:52px;
+  border-radius: 16px;
+  background: linear-gradient(145deg, var(--bg-panel), #fff);
+  display:flex; align-items:center; justify-content:center;
+  margin-bottom:18px;
+  transition: transform .4s var(--ease);
+}
+.skill-card:hover .skill-icon{ transform: rotate(-8deg) scale(1.06); }
+.skill-icon svg{ width:26px; height:26px; color: var(--sage-deep); }
+.skill-card h3{ font-size:18px; margin-bottom:8px; }
+.skill-card p{ font-size:14px; color: var(--ink-soft); }
+.skill-badge{
+  margin-top:14px;
+  display:inline-flex; align-items:center; gap:6px;
+  font-size:12.5px; font-weight:700;
+  color: var(--gold);
+}
+.softskills{
+  margin-top: 46px;
+  display:flex;
+  flex-wrap:wrap;
+  gap: 12px;
+}
+.chip{
+  padding: 11px 20px;
+  border-radius:999px;
+  background: var(--bg-panel);
+  border:1px solid var(--line);
+  font-size:14px;
+  font-weight:600;
+  color: var(--forest);
+  display:inline-flex; align-items:center; gap:8px;
+  transition: background .3s ease, transform .3s ease, box-shadow .3s ease;
+}
+.chip svg{ width:15px; height:15px; color: var(--sage-deep); }
+.chip:hover{ background:#fff; transform: translateY(-3px); box-shadow: var(--shadow-sm); }
+
+@media (max-width: 940px){ .skills-grid{ grid-template-columns: repeat(2,1fr); } }
+@media (max-width: 600px){ .skills-grid{ grid-template-columns: 1fr; } }
+
+/* ============================= */
+/* 7. TRAINING / PROGRAMS         */
+/* ============================= */
+.train-grid{
+  display:grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+.train-card{
+  position:relative;
+  background: var(--forest);
+  color: #EFF5EC;
+  border-radius: var(--radius-lg);
+  padding: 30px 28px 28px;
+  overflow:hidden;
+  min-height: 250px;
+  display:flex;
+  flex-direction:column;
+  transition: transform .5s var(--ease), box-shadow .5s var(--ease);
+}
+.train-card:hover{ transform: translateY(-10px); box-shadow: var(--shadow-lg); }
+.train-card::before{
+  content:"";
+  position:absolute; inset:0;
+  background: radial-gradient(120% 120% at 100% 0%, rgba(124,165,127,.35), transparent 60%);
+  pointer-events:none;
+}
+.train-num{
+  font-family: var(--font-display);
+  font-style:italic;
+  font-size:15px;
+  color: var(--gold);
+  opacity:.9;
+}
+.train-card h3{ color:#fff; font-size:20px; margin-top:14px; line-height:1.3; }
+.train-card .t-org{ color: #C7DEC8; font-size:13.5px; margin-top:10px; font-weight:600; }
+.train-card .t-meta{ color: #A9C2AC; font-size:12.5px; margin-top: auto; padding-top:18px; }
+.train-icon{
+  position:absolute; right:22px; top:22px;
+  width:38px; height:38px;
+  border-radius:50%;
+  background: rgba(255,255,255,.08);
+  display:flex; align-items:center; justify-content:center;
+}
+.train-icon svg{ width:18px; height:18px; color:#fff; }
+
+@media (max-width: 940px){ .train-grid{ grid-template-columns: repeat(2,1fr); } }
+@media (max-width: 620px){ .train-grid{ grid-template-columns: 1fr; } }
+
+/* ============================= */
+/* 8. CERTIFICATES                */
+/* ============================= */
+.cert-grid{
+  display:grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+.cert-card{
+  cursor:pointer;
+  background:#fff;
+  border-radius: var(--radius-md);
+  overflow:hidden;
+  border: 1px solid var(--line);
+  transition: transform .4s var(--ease), box-shadow .4s var(--ease);
+  position:relative;
+}
+.cert-card:hover{ transform: translateY(-8px); box-shadow: var(--shadow-lg); }
+.cert-thumb{
+  aspect-ratio: 4/3;
+  overflow:hidden;
+  background: var(--bg-panel);
+  position:relative;
+}
+.cert-thumb img{
+  width:100%; height:100%; object-fit:cover;
+  transition: transform .6s var(--ease);
+}
+.cert-card:hover .cert-thumb img{ transform: scale(1.09); }
+.cert-thumb .zoom{
+  position:absolute; inset:0;
+  background: linear-gradient(0deg, rgba(22,38,27,.55), transparent 55%);
+  display:flex; align-items:flex-end; justify-content:flex-end;
+  padding:12px;
+  opacity:0;
+  transition: opacity .35s ease;
+}
+.cert-card:hover .zoom{ opacity:1; }
+.zoom span{
+  width:36px; height:36px; border-radius:50%;
+  background:#fff; display:flex; align-items:center; justify-content:center;
+}
+.zoom svg{ width:16px; height:16px; color: var(--forest); }
+.cert-info{ padding: 16px 18px 18px; }
+.cert-info h3{ font-size:14.5px; line-height:1.35; }
+.cert-info .t-org{ font-size:12px; color: var(--sage-deep); font-weight:700; margin-top:6px; }
+.cert-info .t-meta{ font-size:11.5px; color: var(--ink-soft); margin-top:6px; }
+
+@media (max-width: 980px){ .cert-grid{ grid-template-columns: repeat(3,1fr); } }
+@media (max-width: 700px){ .cert-grid{ grid-template-columns: repeat(2,1fr); } }
+@media (max-width: 460px){ .cert-grid{ grid-template-columns: 1fr; } }
+
+/* Lightbox */
+.lightbox{
+  position:fixed; inset:0; z-index:900;
+  background: rgba(20,30,22,.86);
+  backdrop-filter: blur(6px);
+  display:flex; align-items:center; justify-content:center;
+  padding: 40px 20px;
+  opacity:0; visibility:hidden;
+  transition: opacity .4s ease, visibility 0s linear .4s;
+}
+.lightbox.open{ opacity:1; visibility:visible; transition: opacity .4s ease; }
+.lightbox-inner{
+  max-width: 620px; width:100%;
+  background:#fff;
+  border-radius: var(--radius-lg);
+  overflow:hidden;
+  transform: scale(.9) translateY(20px);
+  transition: transform .45s var(--ease);
+  max-height: 88vh;
+  display:flex;
+  flex-direction:column;
+}
+.lightbox.open .lightbox-inner{ transform: scale(1) translateY(0); }
+.lightbox-img{
+  overflow:auto;
+  background: var(--bg-panel);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  flex: 1 1 auto;
+  min-height:0;
+}
+.lightbox-img img{ width:100%; height:auto; display:block; }
+.lightbox-cap{ padding: 18px 24px; border-top:1px solid var(--line); flex-shrink:0; }
+.lightbox-cap h3{ font-size:16px; }
+.lightbox-cap .t-org{ color: var(--sage-deep); font-weight:700; font-size:13px; margin-top:4px; }
+.lightbox-close, .lightbox-nav{
+  position:fixed;
+  width:46px; height:46px;
+  border-radius:50%;
+  background: rgba(255,255,255,.14);
+  border: 1.5px solid rgba(255,255,255,.35);
+  color:#fff;
+  display:flex; align-items:center; justify-content:center;
+  transition: background .3s ease, transform .3s ease;
+}
+.lightbox-close:hover, .lightbox-nav:hover{ background: rgba(255,255,255,.3); transform: scale(1.06); }
+.lightbox-close{ top:26px; right:26px; }
+.lightbox-nav svg, .lightbox-close svg{ width:20px; height:20px; }
+.lb-prev{ left:26px; top:50%; transform: translateY(-50%); }
+.lb-next{ right:26px; top:50%; transform: translateY(-50%); }
+@media (max-width: 640px){
+  .lightbox-nav{ width:38px; height:38px; }
+  .lb-prev{ left:10px; } .lb-next{ right:10px; }
+  .lightbox-close{ top:12px; right:12px; }
+}
+
+/* ============================= */
+/* 9. RESUME                      */
+/* ============================= */
+.resume-panel{
+  background: linear-gradient(135deg, var(--forest), var(--forest-deep));
+  border-radius: var(--radius-lg);
+  padding: 56px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap: 40px;
+  color:#fff;
+  position:relative;
+  overflow:hidden;
+}
+.resume-panel::before{
+  content:"";
+  position:absolute; right:-60px; top:-60px;
+  width:280px; height:280px;
+  border-radius:50%;
+  background: radial-gradient(circle, rgba(124,165,127,.35), transparent 70%);
+}
+.resume-left{ position:relative; z-index:1; max-width:520px; }
+.resume-left .eyebrow{ color: #B9D7BC; }
+.resume-left .eyebrow::before{ background: var(--gold); }
+.resume-left h2{ color:#fff; font-size: clamp(26px,3.4vw,34px); margin-top:12px; }
+.resume-left p{ color:#C7DEC8; margin-top:14px; font-size:15.5px; }
+.resume-actions{ margin-top: 28px; display:flex; gap:14px; flex-wrap:wrap; position:relative; z-index:1;}
+.resume-badge{
+  position:relative; z-index:1;
+  width: 168px; height:168px;
+  border-radius: 50%;
+  border: 1.5px dashed rgba(255,255,255,.35);
+  display:flex; align-items:center; justify-content:center;
+  flex-shrink:0;
+  animation: spin 40s linear infinite;
+}
+.resume-badge-inner{
+  width:128px; height:128px; border-radius:50%;
+  background: rgba(255,255,255,.08);
+  display:flex; align-items:center; justify-content:center;
+  animation: spin 40s linear infinite reverse;
+}
+.resume-badge-inner svg{ width:46px; height:46px; color:#fff; }
+@media (max-width: 780px){
+  .resume-panel{ flex-direction:column; text-align:center; padding: 42px 26px; }
+  .resume-actions{ justify-content:center; }
+  .resume-left{ max-width:100%; }
+}
+
+/* ============================= */
+/* 10. CONTACT                    */
+/* ============================= */
+.contact-grid{
+  display:grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 22px;
+}
+.contact-card{
+  background: var(--bg-panel-2);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  padding: 30px 26px;
+  transition: transform .4s var(--ease), box-shadow .4s var(--ease), background .4s ease;
+}
+.contact-card:hover{ transform: translateY(-8px); box-shadow: var(--shadow-lg); background:#fff; }
+.contact-icon{
+  width:50px; height:50px; border-radius:50%;
+  background: var(--bg-panel);
+  display:flex; align-items:center; justify-content:center;
+  margin-bottom:18px;
+}
+.contact-icon svg{ width:22px; height:22px; color: var(--sage-deep); }
+.contact-card .k{ font-size:12px; text-transform:uppercase; letter-spacing:.08em; color: var(--ink-soft); font-weight:700; }
+.contact-card .v{ margin-top:8px; font-size:16.5px; color: var(--forest); font-weight:600; line-height:1.4; word-break:break-word; }
+.contact-card .go{ margin-top:16px; display:inline-flex; align-items:center; gap:6px; font-size:13px; font-weight:700; color: var(--sage-deep); }
+.contact-card .go svg{ width:14px; height:14px; transition: transform .3s ease; }
+.contact-card:hover .go svg{ transform: translateX(4px); }
+
+@media (max-width: 900px){ .contact-grid{ grid-template-columns: 1fr; } }
+
+/* ============================= */
+/* 11. FOOTER                     */
+/* ============================= */
+footer{
+  background: var(--forest-deep);
+  color: #B9CBBB;
+  padding: 62px 0 30px;
+  position:relative;
+}
+.footer-top{
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-start;
+  gap:40px;
+  flex-wrap:wrap;
+  padding-bottom: 36px;
+  border-bottom: 1px solid rgba(255,255,255,.08);
+}
+.footer-brand{
+  font-family: var(--font-display);
+  font-size: 24px;
+  color:#fff;
+  display:flex; align-items:center; gap:10px;
+}
+.footer-brand .brand-mark{ box-shadow:none; }
+.footer-tag{ margin-top:12px; max-width:280px; font-size:14px; color:#93A996; }
+.footer-links{ display:flex; gap: 56px; flex-wrap:wrap; }
+.footer-col h4{ color:#fff; font-size:13px; text-transform:uppercase; letter-spacing:.08em; margin-bottom:14px; font-family:var(--font-body); font-weight:700; }
+.footer-col a{ display:block; padding:6px 0; font-size:14px; color:#93A996; transition: color .25s ease, transform .25s ease; }
+.footer-col a:hover{ color:#fff; transform: translateX(4px); }
+.footer-bottom{
+  margin-top: 28px;
+  display:flex; justify-content:space-between; align-items:center;
+  flex-wrap:wrap; gap:14px;
+  font-size:13px; color:#7C9280;
+}
+.to-top{
+  width:44px; height:44px; border-radius:50%;
+  background: rgba(255,255,255,.06);
+  border: 1px solid rgba(255,255,255,.14);
+  color:#fff;
+  display:flex; align-items:center; justify-content:center;
+  transition: background .3s ease, transform .3s ease;
+}
+.to-top:hover{ background: var(--sage-deep); transform: translateY(-4px); }
+.to-top svg{ width:18px; height:18px; }
+
+/* Back-to-top floating button */
+.fab-top{
+  position:fixed;
+  right: 24px; bottom: 24px;
+  width:48px; height:48px; border-radius:50%;
+  background: var(--forest);
+  color:#fff;
+  display:flex; align-items:center; justify-content:center;
+  box-shadow: var(--shadow-md);
+  z-index: 400;
+  opacity:0; visibility:hidden; transform: translateY(14px);
+  transition: opacity .4s ease, transform .4s ease, visibility 0s linear .4s, background .3s ease;
+}
+.fab-top.show{ opacity:1; visibility:visible; transform:none; transition: opacity .4s ease, transform .4s ease; }
+.fab-top:hover{ background: var(--sage-deep); }
+.fab-top svg{ width:19px; height:19px; }
+</style>
+</head>
+<body>
+
+<div class="leaf-field" id="leafField" aria-hidden="true"></div>
+
+<!-- ============ NAV ============ -->
+<nav class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="#home" class="brand"><span class="brand-mark">P</span> Prathiusha</a>
+    <div class="nav-links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#training">Training</a>
+      <a href="#certificates">Certificates</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="nav-cta">
+      <a href="#contact" class="btn btn-ghost">Hire Me</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#education">Education</a>
+  <a href="#skills">Skills</a>
+  <a href="#training">Training</a>
+  <a href="#certificates">Certificates</a>
+  <a href="#resume">Resume</a>
+  <a href="#contact">Contact</a>
+  <a href="#contact" class="btn btn-primary">Get in touch</a>
+</div>
+
+<!-- ============ HERO ============ -->
+<header class="hero" id="home">
+  <div class="wrap hero-inner">
+    <div class="hero-copy">
+      <div class="eyebrow reveal in">Portfolio · Fresher</div>
+      <h1>
+        <span class="line"><span>Hi, I'm</span></span>
+        <span class="line"><span><span class="accent">Prathiusha&nbsp;R</span></span></span>
+        <span class="line"><span>Desktop Publishing</span></span>
+        <span class="line"><span>Operator</span></span>
+      </h1>
+      <p class="hero-role reveal">B.Sc Physics graduate with hands-on training in desktop publishing, typewriting and tailoring — looking for an opportunity to grow, contribute and build a career in a forward-moving organisation.</p>
+      <div class="hero-actions reveal">
+        <a href="resume.pdf" download="Prathiusha_R_Resume.pdf" class="btn btn-primary">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M6.5 10.5 12 16l5.5-5.5"/><path d="M5 21h14"/></svg>
+          Download Resume
+        </a>
+        <a href="#contact" class="btn btn-ghost">
+          Let's Connect
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+      <div class="hero-stats reveal">
+        <div>
+          <div class="stat-num"><span class="counter" data-target="8">0</span>+</div>
+          <div class="stat-label">Certifications earned</div>
+        </div>
+        <div>
+          <div class="stat-num"><span class="counter" data-target="45">0</span></div>
+          <div class="stat-label">WPM typing speed</div>
+        </div>
+        <div>
+          <div class="stat-num"><span class="counter" data-target="3">0</span></div>
+          <div class="stat-label">Academic qualifications</div>
+        </div>
+        <div>
+          <div class="stat-num"><span class="counter" data-target="2">0</span></div>
+          <div class="stat-label">Languages known</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-visual reveal">
+      <div class="photo-orbit">
+        <div class="orbit-ring"><span class="orbit-dot"></span></div>
+        <div class="photo-frame" id="tiltCard">
+          <img src="profile.jpg" alt="Portrait of Prathiusha R">
+        </div>
+        <div class="badge-float badge-1">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 2 7l10 5 10-5-10-5Z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+          B.Sc Physics Grad
+        </div>
+        <div class="badge-float badge-2">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 8h10M7 12h10M7 16h6"/></svg>
+          DTP Operator NSQF-3
+        </div>
+        <div class="badge-float badge-3">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="5"/><path d="M6 21v-2a6 6 0 0 1 12 0v2"/></svg>
+          Karur, Tamil Nadu
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="scroll-cue">
+    <span>Scroll</span>
+    <span class="stick"></span>
+  </div>
+</header>
+
+<!-- ============ ABOUT ============ -->
+<section class="section-pad" id="about">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">About Me</div>
+      <h2>A little about my journey</h2>
+    </div>
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <p class="lead">"Seeking an innovative and challenging career in a growing organisation."</p>
+        <p>I completed my B.Sc in Physics from Dr. Kalaignar Government Arts College, Kulithalai, and went on to build practical, job-ready skills — from a government-certified Desktop Publishing Operator course to senior-grade typewriting in both Tamil and English, and a diploma in tailoring.</p>
+        <p>I'm self-confident, hard-working and sincere, enjoy working independently, and stay positive under pressure. Outside of my professional training, I love reading books — it's where I keep learning something new every day.</p>
+      </div>
+      <div class="info-grid reveal">
+        <div class="info-card">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+          <div class="k">Date of Birth</div>
+          <div class="v">24 Sep 2001</div>
+        </div>
+        <div class="info-card">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/></svg>
+          <div class="k">Gender</div>
+          <div class="v">Female</div>
+        </div>
+        <div class="info-card">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.4-7-11a7 7 0 0 1 14 0c0 4.6-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+          <div class="k">Nationality</div>
+          <div class="v">Indian</div>
+        </div>
+        <div class="info-card">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14M5 8a2 2 0 0 1-2-2V5a1 1 0 0 1 1-1h16a1 1 0 0 1 1 1v1a2 2 0 0 1-2 2M8 8v13M16 8v13M5 21h14"/></svg>
+          <div class="k">Marital Status</div>
+          <div class="v">Unmarried</div>
+        </div>
+        <div class="info-card">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8l6 5 6-5"/><rect x="3" y="5" width="18" height="14" rx="2"/></svg>
+          <div class="k">Languages</div>
+          <div class="v">English &amp; Tamil</div>
+        </div>
+        <div class="info-card">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/></svg>
+          <div class="k">Hobby</div>
+          <div class="v">Reading Books</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EDUCATION ============ -->
+<section class="section-pad" id="education" style="background:var(--bg-panel);">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">Education</div>
+      <h2>Academic timeline</h2>
+      <p>Three milestones that built the foundation for everything I've learned since.</p>
+    </div>
+
+    <div class="timeline" id="timeline">
+      <div class="timeline-vine">
+        <svg viewBox="0 0 2 100" preserveAspectRatio="none">
+          <path d="M1,0 L1,100"/>
+          <path class="vine-fill" id="vinePath" d="M1,0 L1,100" pathLength="1"/>
+        </svg>
+      </div>
+
+      <div class="t-item reveal">
+        <div class="t-dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5Z"/><path d="M6 12v5c0 1.5 3 3 6 3s6-1.5 6-3v-5"/></svg></div>
+        <div class="t-card">
+          <div>
+            <h3>SSLC — 10th Standard</h3>
+            <div class="t-org">State Board of Tamil Nadu</div>
+            <div class="t-score">82% Secured</div>
+          </div>
+          <div class="t-year">2017</div>
+        </div>
+      </div>
+
+      <div class="t-item reveal">
+        <div class="t-dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5Z"/><path d="M6 12v5c0 1.5 3 3 6 3s6-1.5 6-3v-5"/></svg></div>
+        <div class="t-card">
+          <div>
+            <h3>Higher Secondary (+2)</h3>
+            <div class="t-org">Govt. Model Higher Secondary School, Thragampatti</div>
+            <div class="t-score">65% Secured</div>
+          </div>
+          <div class="t-year">2019</div>
+        </div>
+      </div>
+
+      <div class="t-item reveal">
+        <div class="t-dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div>
+        <div class="t-card">
+          <div>
+            <h3>B.Sc Physics</h3>
+            <div class="t-org">Dr. Kalaignar Govt. Arts College, Kulithalai — Bharathidasan University</div>
+            <div class="t-score">81% · Excellent with A+ Grade</div>
+          </div>
+          <div class="t-year">2022</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SKILLS ============ -->
+<section class="section-pad" id="skills">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">Skills</div>
+      <h2>What I bring to the table</h2>
+      <p>A practical mix of technical training and dependable work habits.</p>
+    </div>
+
+    <div class="skills-grid">
+      <div class="skill-card reveal">
+        <div class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div>
+        <h3>Desktop Publishing</h3>
+        <p>Certified DTP Operator (NSQF Level 3) — page layout, formatting and print-ready document design.</p>
+        <div class="skill-badge">National Trade Certificate</div>
+      </div>
+      <div class="skill-card reveal">
+        <div class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h10"/></svg></div>
+        <h3>Typewriting — Tamil</h3>
+        <p>Senior grade certified with First Class, trained for speed and accuracy in Tamil typewriting.</p>
+        <div class="skill-badge">45 Words / Minute</div>
+      </div>
+      <div class="skill-card reveal">
+        <div class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h10"/></svg></div>
+        <h3>Typewriting — English</h3>
+        <p>Senior grade certified with distinction, building on junior-grade foundations in English typing.</p>
+        <div class="skill-badge">45 Words / Minute</div>
+      </div>
+      <div class="skill-card reveal">
+        <div class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="13" rx="2"/><path d="M8 21h8M12 16v5"/></svg></div>
+        <h3>Basic Computer Skills</h3>
+        <p>Comfortable with everyday computer operations, file handling and office documentation.</p>
+        <div class="skill-badge">Working Knowledge</div>
+      </div>
+      <div class="skill-card reveal">
+        <div class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.4 14.5 16 10l4.4-4.5a2 2 0 0 0 0-2.8L19 1.3a2 2 0 0 0-2.8 0L12 5.7 7.4 1.3a2 2 0 0 0-2.8 0L3.2 2.7a2 2 0 0 0 0 2.8L7.6 10l-4.4 4.5a2 2 0 0 0 0 2.8l1.4 1.4a2 2 0 0 0 2.8 0L12 14.3l4.6 4.4a2 2 0 0 0 2.8 0l1.4-1.4a2 2 0 0 0 0-2.8Z"/></svg></div>
+        <h3>Tailoring &amp; Fashion</h3>
+        <p>Diploma in tailoring covering garment construction and finishing techniques, graded "A".</p>
+        <div class="skill-badge">Diploma Certified</div>
+      </div>
+      <div class="skill-card reveal">
+        <div class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 2 7l10 5 10-5-10-5Z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg></div>
+        <h3>Agri-Value Addition</h3>
+        <p>Trained in millet value-added product development under a state-run entrepreneurship programme.</p>
+        <div class="skill-badge">EDII-TN Certified</div>
+      </div>
+    </div>
+
+    <div class="softskills reveal">
+      <div class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Self-confident &amp; dedicated</div>
+      <div class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Hard-working &amp; sincere</div>
+      <div class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Positive thinker</div>
+      <div class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Works independently</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TRAINING ============ -->
+<section class="section-pad" id="training" style="background:var(--bg-panel);">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">Practical Training</div>
+      <h2>Programmes &amp; hands-on learning</h2>
+      <p>Government and institute-led programmes where I built job-ready, practical skills.</p>
+    </div>
+
+    <div class="train-grid">
+      <div class="train-card reveal">
+        <div class="train-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div>
+        <div class="train-num">01</div>
+        <h3>Desktop Publishing Operator (NSQF Level 3)</h3>
+        <div class="t-org">Govt. Industrial Training Institute for Women, Karur</div>
+        <div class="t-meta">Aug 2024 – Jul 2025 · National Trade Certificate</div>
+      </div>
+      <div class="train-card reveal">
+        <div class="train-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.4 14.5 16 10l4.4-4.5a2 2 0 0 0 0-2.8L19 1.3a2 2 0 0 0-2.8 0L12 5.7 7.4 1.3a2 2 0 0 0-2.8 0L3.2 2.7a2 2 0 0 0 0 2.8L7.6 10l-4.4 4.5a2 2 0 0 0 0 2.8l1.4 1.4a2 2 0 0 0 2.8 0L12 14.3l4.6 4.4a2 2 0 0 0 2.8 0l1.4-1.4a2 2 0 0 0 0-2.8Z"/></svg></div>
+        <div class="train-num">02</div>
+        <h3>Certificate in Tailoring</h3>
+        <div class="t-org">Jesra Tailoring &amp; Fashion Institute, Tirunelveli</div>
+        <div class="t-meta">Jan 2025 – Jun 2025 · Graded "A"</div>
+      </div>
+      <div class="train-card reveal">
+        <div class="train-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 2 7l10 5 10-5-10-5Z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg></div>
+        <div class="train-num">03</div>
+        <h3>Millet Value Added Products Training</h3>
+        <div class="t-org">EDII-TN · Focus Blocks Development Programme</div>
+        <div class="t-meta">21 – 23 Jan 2026, Thogamalai Block, Karur</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CERTIFICATES ============ -->
+<section class="section-pad" id="certificates">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">Certificates</div>
+      <h2>Verified credentials</h2>
+      <p>Click any certificate to view it in full detail.</p>
+    </div>
+
+    <div class="cert-grid" id="certGrid">
+      <!-- cert cards injected identically in HTML for no-js fallback, and used by JS lightbox -->
+      <div class="cert-card" data-img="cert-dtp.jpg" data-title="National Trade Certificate — Desktop Publishing Operator" data-org="Directorate General of Training, Govt. of India · NSQF Level 3" data-meta="Issued 04 Sep 2025">
+        <div class="cert-thumb"><img src="cert-dtp.jpg" alt="National Trade Certificate - Desktop Publishing Operator" loading="lazy"><div class="zoom"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/><path d="M11 8v6M8 11h6"/></svg></span></div></div>
+        <div class="cert-info">
+          <h3>National Trade Certificate — DTP Operator</h3>
+          <div class="t-org">Directorate General of Training</div>
+          <div class="t-meta">NSQF Level 3 · Sep 2025</div>
+        </div>
+      </div>
+
+      <div class="cert-card" data-img="cert-type-tamil-senior.jpg" data-title="Senior Grade Typewriting — Tamil" data-org="Govt. of Tamil Nadu, Dept. of Technical Education" data-meta="45 WPM · First Class · Aug 2022">
+        <div class="cert-thumb"><img src="cert-type-tamil-senior.jpg" alt="Senior Grade Typewriting Tamil certificate" loading="lazy"><div class="zoom"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/><path d="M11 8v6M8 11h6"/></svg></span></div></div>
+        <div class="cert-info">
+          <h3>Senior Grade Typewriting — Tamil</h3>
+          <div class="t-org">Dept. of Technical Education, TN</div>
+          <div class="t-meta">45 WPM · First Class · 2022</div>
+        </div>
+      </div>
+
+      <div class="cert-card" data-img="cert-type-english-senior.jpg" data-title="Senior Grade Typewriting — English" data-org="Govt. of Tamil Nadu, Dept. of Technical Education" data-meta="45 WPM · First Class with Distinction · Feb 2022">
+        <div class="cert-thumb"><img src="cert-type-english-senior.jpg" alt="Senior Grade Typewriting English certificate" loading="lazy"><div class="zoom"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/><path d="M11 8v6M8 11h6"/></svg></span></div></div>
+        <div class="cert-info">
+          <h3>Senior Grade Typewriting — English</h3>
+          <div class="t-org">Dept. of Technical Education, TN</div>
+          <div class="t-meta">45 WPM · Distinction · 2022</div>
+        </div>
+      </div>
+
+      <div class="cert-card" data-img="cert-bsc-degree.jpg" data-title="Bachelor of Science — Physics" data-org="Bharathidasan University" data-meta="Excellent with A+ Grade · Apr 2022">
+        <div class="cert-thumb"><img src="cert-bsc-degree.jpg" alt="B.Sc Physics degree certificate" loading="lazy"><div class="zoom"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/><path d="M11 8v6M8 11h6"/></svg></span></div></div>
+        <div class="cert-info">
+          <h3>B.Sc Physics Degree</h3>
+          <div class="t-org">Bharathidasan University</div>
+          <div class="t-meta">A+ Grade · 2022</div>
+        </div>
+      </div>
+
+      <div class="cert-card" data-img="cert-type-tamil-junior.jpg" data-title="Junior Grade Typewriting — Tamil" data-org="Govt. of Tamil Nadu, Dept. of Technical Education" data-meta="30 WPM · First Class with Distinction · Feb 2022">
+        <div class="cert-thumb"><img src="cert-type-tamil-junior.jpg" alt="Junior Grade Typewriting Tamil certificate" loading="lazy"><div class="zoom"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/><path d="M11 8v6M8 11h6"/></svg></span></div></div>
+        <div class="cert-info">
+          <h3>Junior Grade Typewriting — Tamil</h3>
+          <div class="t-org">Dept. of Technical Education, TN</div>
+          <div class="t-meta">30 WPM · Distinction · 2022</div>
+        </div>
+      </div>
+
+      <div class="cert-card" data-img="cert-type-english-junior.jpg" data-title="Junior Grade Typewriting — English" data-org="Govt. of Tamil Nadu, Dept. of Technical Education" data-meta="30 WPM · First Class with Distinction · Sep 2021">
+        <div class="cert-thumb"><img src="cert-type-english-junior.jpg" alt="Junior Grade Typewriting English certificate" loading="lazy"><div class="zoom"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/><path d="M11 8v6M8 11h6"/></svg></span></div></div>
+        <div class="cert-info">
+          <h3>Junior Grade Typewriting — English</h3>
+          <div class="t-org">Dept. of Technical Education, TN</div>
+          <div class="t-meta">30 WPM · Distinction · 2021</div>
+        </div>
+      </div>
+
+      <div class="cert-card" data-img="cert-tailoring.jpg" data-title="Diploma Certificate — Tailoring" data-org="Bharat Tailoring &amp; Fashion Institute" data-meta="Grade A · Jul 2025">
+        <div class="cert-thumb"><img src="cert-tailoring.jpg" alt="Tailoring diploma certificate" loading="lazy"><div class="zoom"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/><path d="M11 8v6M8 11h6"/></svg></span></div></div>
+        <div class="cert-info">
+          <h3>Diploma in Tailoring</h3>
+          <div class="t-org">Bharat Tailoring &amp; Fashion Institute</div>
+          <div class="t-meta">Grade A · 2025</div>
+        </div>
+      </div>
+
+      <div class="cert-card" data-img="cert-millet.jpg" data-title="Millet Value Added Products Training Programme" data-org="EDII-TN · State Planning Commission, Tamil Nadu" data-meta="Focus Blocks Development Programme · Jan 2026">
+        <div class="cert-thumb"><img src="cert-millet.jpg" alt="Millet Value Added Products Training certificate" loading="lazy"><div class="zoom"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/><path d="M11 8v6M8 11h6"/></svg></span></div></div>
+        <div class="cert-info">
+          <h3>Millet Value Added Products Training</h3>
+          <div class="t-org">EDII-TN</div>
+          <div class="t-meta">FBDP · Jan 2026</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Lightbox markup -->
+<div class="lightbox" id="lightbox" aria-hidden="true">
+  <button class="lightbox-close" id="lbClose" aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  <button class="lightbox-nav lb-prev" id="lbPrev" aria-label="Previous certificate"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+  <button class="lightbox-nav lb-next" id="lbNext" aria-label="Next certificate"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button>
+  <div class="lightbox-inner">
+    <div class="lightbox-img"><img id="lbImg" src="" alt=""></div>
+    <div class="lightbox-cap">
+      <h3 id="lbTitle"></h3>
+      <div class="t-org" id="lbOrg"></div>
+    </div>
+  </div>
+</div>
+
+<!-- ============ RESUME ============ -->
+<section class="section-pad" id="resume">
+  <div class="wrap">
+    <div class="resume-panel reveal">
+      <div class="resume-left">
+        <div class="eyebrow">Resume</div>
+        <h2>Take a closer look at my full resume</h2>
+        <p>Every qualification, certificate and detail from my academic and training journey — in one document, ready to view or download.</p>
+        <div class="resume-actions">
+          <a href="resume.pdf" target="_blank" rel="noopener" class="btn btn-light">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>
+            View Resume
+          </a>
+          <a href="resume.pdf" download="Prathiusha_R_Resume.pdf" class="btn btn-ghost" style="border-color:rgba(255,255,255,.35); color:#fff;">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M6.5 10.5 12 16l5.5-5.5"/><path d="M5 21h14"/></svg>
+            Download PDF
+          </a>
+        </div>
+      </div>
+      <div class="resume-badge">
+        <div class="resume-badge-inner">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6"/><path d="M9 13h6M9 17h6M9 9h1"/></svg>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="section-pad" id="contact" style="background:var(--bg-panel);">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">Contact</div>
+      <h2>Let's get in touch</h2>
+      <p>Have an opportunity in mind? I'd love to hear from you.</p>
+    </div>
+
+    <div class="contact-grid">
+      <a class="contact-card reveal" href="mailto:prathiushar001@gmail.com">
+        <div class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6 10-6"/></svg></div>
+        <div class="k">Email</div>
+        <div class="v">prathiushar001@gmail.com</div>
+        <div class="go">Send an email <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></div>
+      </a>
+      <a class="contact-card reveal" href="tel:+916383346164">
+        <div class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3A19.5 19.5 0 0 1 5.1 12.8a19.8 19.8 0 0 1-3-8.6A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.7a2 2 0 0 1-.5 2.1L8 9.7a16 16 0 0 0 6.3 6.3l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.5 2.7.6a2 2 0 0 1 1.7 2Z"/></svg></div>
+        <div class="k">Phone</div>
+        <div class="v">+91 63833 46164</div>
+        <div class="go">Call now <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></div>
+      </a>
+      <div class="contact-card reveal">
+        <div class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.4-7-11a7 7 0 0 1 14 0c0 4.6-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg></div>
+        <div class="k">Location</div>
+        <div class="v">No. 10/183, Naganoor Colony,<br>Naganoor Post, Kulithalai TK,<br>Karur – 621313, Tamil Nadu</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="wrap">
+    <div class="footer-top">
+      <div>
+        <div class="footer-brand"><span class="brand-mark">P</span> Prathiusha R</div>
+        <p class="footer-tag">Desktop Publishing Operator &amp; B.Sc Physics graduate, building a career one certificate at a time.</p>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <a href="#about">About</a>
+          <a href="#education">Education</a>
+          <a href="#skills">Skills</a>
+        </div>
+        <div class="footer-col">
+          <h4>More</h4>
+          <a href="#training">Training</a>
+          <a href="#certificates">Certificates</a>
+          <a href="#resume">Resume</a>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <a href="mailto:prathiushar001@gmail.com">Email</a>
+          <a href="tel:+916383346164">Phone</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> Prathiusha R. All rights reserved.</span>
+      <button class="to-top" id="toTop" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+    </div>
+  </div>
+</footer>
+
+<button class="fab-top" id="fabTop" aria-label="Scroll to top">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<script>
+(function(){
+  "use strict";
+  var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* ---------- Year ---------- */
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  /* ---------- Ambient leaves ---------- */
+  (function leaves(){
+    var field = document.getElementById('leafField');
+    if(!field || reduceMotion) return;
+    var svgLeaf = '<svg viewBox="0 0 24 24" width="100%" height="100%" fill="currentColor"><path d="M12 2C7 4 3 9 3 14a9 9 0 0 0 9 8c5-1 9-6 9-12 0-3-2-6-4-7 1 3 0 6-2 8-1-3-3-5-3-9Z"/></svg>';
+    var count = window.innerWidth < 700 ? 6 : 12;
+    for(var i=0;i<count;i++){
+      var el = document.createElement('div');
+      el.className = 'leaf';
+      el.innerHTML = svgLeaf;
+      var size = 18 + Math.random()*34;
+      el.style.width = size+'px';
+      el.style.height = size+'px';
+      el.style.left = Math.random()*100+'%';
+      el.style.top = Math.random()*100+'%';
+      el.style.animationDuration = (8 + Math.random()*10)+'s';
+      el.style.animationDelay = (Math.random()*6)+'s';
+      field.appendChild(el);
+    }
+  })();
+
+  /* ---------- Nav scroll state ---------- */
+  var nav = document.getElementById('nav');
+  var fabTop = document.getElementById('fabTop');
+  function onScroll(){
+    var y = window.scrollY || window.pageYOffset;
+    nav.classList.toggle('scrolled', y > 30);
+    fabTop.classList.toggle('show', y > 700);
+  }
+  document.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+
+  /* ---------- Hamburger / mobile menu ---------- */
+  var hamburger = document.getElementById('hamburger');
+  var mobileMenu = document.getElementById('mobileMenu');
+  function closeMenu(){
+    hamburger.classList.remove('open');
+    mobileMenu.classList.remove('open');
+    hamburger.setAttribute('aria-expanded','false');
+  }
+  hamburger.addEventListener('click', function(){
+    var open = hamburger.classList.toggle('open');
+    mobileMenu.classList.toggle('open', open);
+    hamburger.setAttribute('aria-expanded', open ? 'true':'false');
+  });
+  mobileMenu.querySelectorAll('a').forEach(function(a){ a.addEventListener('click', closeMenu); });
+
+  /* ---------- Smooth scroll with nav offset ---------- */
+  var navH = document.documentElement.style.getPropertyValue('--nav-h');
+  document.querySelectorAll('a[href^="#"]').forEach(function(a){
+    a.addEventListener('click', function(e){
+      var id = a.getAttribute('href');
+      if(id.length < 2) return;
+      var target = document.querySelector(id);
+      if(!target) return;
+      e.preventDefault();
+      var top = target.getBoundingClientRect().top + window.pageYOffset - 70;
+      window.scrollTo({ top: top, behavior: reduceMotion ? 'auto' : 'smooth' });
+      history.pushState(null, '', id);
+    });
+  });
+
+  document.getElementById('toTop').addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior: reduceMotion ? 'auto':'smooth' });
+  });
+  fabTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior: reduceMotion ? 'auto':'smooth' });
+  });
+
+  /* ---------- Active nav link on scroll ---------- */
+  var sections = ['home','about','education','skills','training','certificates','resume','contact']
+    .map(function(id){ return document.getElementById(id); }).filter(Boolean);
+  var navAnchors = document.querySelectorAll('.nav-links a');
+  var navObserver = new IntersectionObserver(function(entries){
+    entries.forEach(function(entry){
+      if(entry.isIntersecting){
+        var id = '#'+entry.target.id;
+        navAnchors.forEach(function(a){ a.classList.toggle('active', a.getAttribute('href')===id); });
+      }
+    });
+  }, { rootMargin: '-45% 0px -50% 0px', threshold: 0 });
+  sections.forEach(function(s){ navObserver.observe(s); });
+
+  /* ---------- Reveal on scroll ---------- */
+  var revealEls = document.querySelectorAll('.reveal');
+  var revealObserver = new IntersectionObserver(function(entries){
+    entries.forEach(function(entry, i){
+      if(entry.isIntersecting){
+        entry.target.style.setProperty('--i', i % 6);
+        entry.target.classList.add('in');
+        revealObserver.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -60px 0px' });
+  revealEls.forEach(function(el){ revealObserver.observe(el); });
+
+  /* Timeline items also need 'in' class for dot fill */
+  var tItems = document.querySelectorAll('.t-item');
+  var tObserver = new IntersectionObserver(function(entries){
+    entries.forEach(function(entry){
+      if(entry.isIntersecting){ entry.target.classList.add('in'); }
+    });
+  }, { threshold: 0.4 });
+  tItems.forEach(function(el){ tObserver.observe(el); });
+
+  /* ---------- Animated counters ---------- */
+  var counters = document.querySelectorAll('.counter');
+  var counterObserver = new IntersectionObserver(function(entries){
+    entries.forEach(function(entry){
+      if(!entry.isIntersecting) return;
+      var el = entry.target;
+      var target = parseInt(el.getAttribute('data-target'),10) || 0;
+      if(reduceMotion){ el.textContent = target; counterObserver.unobserve(el); return; }
+      var dur = 1400, startTime = null;
+      function step(ts){
+        if(!startTime) startTime = ts;
+        var progress = Math.min((ts-startTime)/dur, 1);
+        var eased = 1 - Math.pow(1-progress, 3);
+        el.textContent = Math.round(eased*target);
+        if(progress < 1){ requestAnimationFrame(step); }
+      }
+      requestAnimationFrame(step);
+      counterObserver.unobserve(el);
+    });
+  }, { threshold: 0.6 });
+  counters.forEach(function(el){ counterObserver.observe(el); });
+
+  /* ---------- Timeline vine scroll fill ---------- */
+  var vinePath = document.getElementById('vinePath');
+  var timelineEl = document.getElementById('timeline');
+  function updateVine(){
+    if(!vinePath || !timelineEl) return;
+    var rect = timelineEl.getBoundingClientRect();
+    var vh = window.innerHeight;
+    var total = rect.height + vh*0.5;
+    var passed = Math.min(Math.max(vh*0.75 - rect.top, 0), total);
+    var pct = total > 0 ? passed/total : 0;
+    vinePath.style.strokeDashoffset = (1-pct).toFixed(4);
+  }
+  document.addEventListener('scroll', function(){ requestAnimationFrame(updateVine); }, {passive:true});
+  window.addEventListener('resize', updateVine);
+  updateVine();
+
+  /* ---------- 3D tilt on hero photo ---------- */
+  var tiltCard = document.getElementById('tiltCard');
+  if(tiltCard && !reduceMotion && window.matchMedia('(hover:hover)').matches){
+    var bounds;
+    tiltCard.addEventListener('mouseenter', function(){ bounds = tiltCard.getBoundingClientRect(); });
+    tiltCard.addEventListener('mousemove', function(e){
+      if(!bounds) bounds = tiltCard.getBoundingClientRect();
+      var x = (e.clientX - bounds.left)/bounds.width - 0.5;
+      var y = (e.clientY - bounds.top)/bounds.height - 0.5;
+      tiltCard.style.transform = 'rotateY('+(x*14)+'deg) rotateX('+(-y*14)+'deg) scale(1.02)';
+    });
+    tiltCard.addEventListener('mouseleave', function(){
+      tiltCard.style.transform = 'rotateY(0) rotateX(0) scale(1)';
+    });
+  }
+
+  /* ---------- Certificate lightbox ---------- */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.cert-card'));
+  var lightbox = document.getElementById('lightbox');
+  var lbImg = document.getElementById('lbImg');
+  var lbTitle = document.getElementById('lbTitle');
+  var lbOrg = document.getElementById('lbOrg');
+  var currentIndex = 0;
+
+  function openLightbox(i){
+    currentIndex = (i + cards.length) % cards.length;
+    var c = cards[currentIndex];
+    lbImg.src = c.getAttribute('data-img');
+    lbImg.alt = c.getAttribute('data-title');
+    lbTitle.textContent = c.getAttribute('data-title');
+    lbOrg.textContent = c.getAttribute('data-org') + ' — ' + c.getAttribute('data-meta');
+    lightbox.classList.add('open');
+    lightbox.setAttribute('aria-hidden','false');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeLightbox(){
+    lightbox.classList.remove('open');
+    lightbox.setAttribute('aria-hidden','true');
+    document.body.style.overflow = '';
+  }
+  cards.forEach(function(card, i){
+    card.addEventListener('click', function(){ openLightbox(i); });
+    card.setAttribute('tabindex','0');
+    card.setAttribute('role','button');
+    card.addEventListener('keydown', function(e){
+      if(e.key === 'Enter' || e.key === ' '){ e.preventDefault(); openLightbox(i); }
+    });
+  });
+  document.getElementById('lbClose').addEventListener('click', closeLightbox);
+  document.getElementById('lbPrev').addEventListener('click', function(){ openLightbox(currentIndex-1); });
+  document.getElementById('lbNext').addEventListener('click', function(){ openLightbox(currentIndex+1); });
+  lightbox.addEventListener('click', function(e){ if(e.target === lightbox) closeLightbox(); });
+  document.addEventListener('keydown', function(e){
+    if(!lightbox.classList.contains('open')) return;
+    if(e.key === 'Escape') closeLightbox();
+    if(e.key === 'ArrowLeft') openLightbox(currentIndex-1);
+    if(e.key === 'ArrowRight') openLightbox(currentIndex+1);
+  });
+
+})();
+</script>
+</body>
+</html>
